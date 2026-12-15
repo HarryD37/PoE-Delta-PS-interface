@@ -2,7 +2,8 @@
 
 **A PoE-powered Ethernet remote control for Delta Elektronika power supplies.**
 
-<img width="1002" height="515" alt="image" src="https://github.com/user-attachments/assets/ef35a8a9-6054-409e-a0d8-49f4f228f0cd" />
+<img width="952" height="472" alt="image" src="https://github.com/user-attachments/assets/cc8f7752-5af7-468a-957b-d41e5119aa0d" />
+
 
 
 An ESP32 board that plugs into the analog programming interface of a
