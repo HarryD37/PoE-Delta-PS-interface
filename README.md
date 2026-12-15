@@ -10,8 +10,7 @@ Delta Elektronika SM / ES series supply and makes it controllable over the
 network, through a web panel or SCPI over a raw TCP socket. It programs the
 voltage and current setpoints with a 16-bit DAC, reads back the monitor
 outputs with a 16-bit ADC, and shows the supply's CC and OT status lines.
-The board is powered entirely over Power-over-Ethernet: one cable to the
-supply's sub-D connector, one network cable.
+The board is powered entirely over Power-over-Ethernet.
 
 > **Status:** firmware 1.5.1. Tested on real hardware: setpoints, readback,
 > status lines and PoE power all work (see [Tested hardware](#tested-hardware)).
