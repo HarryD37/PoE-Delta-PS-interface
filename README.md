@@ -86,18 +86,6 @@ current, 5 V monitor = 100 %. See the schematic for the D-sub pinout.
 | Vmon / Imon (ADC)       | ✅ |
 | CC / OT status lines    | ✅ |
 
-## Repository layout
-
-```
-main/
-├── main.kicad_sch / .kicad_pcb    KiCad 9 schematic and PCB
-├── ESP.pretty/                    custom footprint (ESP32-U4WDH QFN-48)
-├── jlcpcb/production_files/       Gerbers, BOM and CPL for JLCPCB
-├── production/                    BOM, positions, netlist
-└── software/                      PlatformIO firmware
-    ├── platformio.ini
-    └── src/main.cpp
-```
 
 ## Building the firmware
 
